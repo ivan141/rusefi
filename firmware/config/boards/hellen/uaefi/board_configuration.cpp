@@ -14,6 +14,7 @@
 #include "connectors/generated_board_pin_names.h"
 #ifndef EFI_BOOTLOADER
 #include "AemXSeriesLambda.h"
+#include "ne24_g4_board.cpp"
 #endif // EFI_BOOTLOADER
 
 #include "../uaefi121/mega-uaefi.h"
@@ -194,6 +195,9 @@ void setup_custom_board_overrides() {
 	custom_board_periodicSlowCallback = uaefi_slowCallback;
 	custom_board_fix_configuration = uaefi_fixConfiguration;
 	custom_board_applyBasicConfiguration = applyUaefiBasicConfiguration;
+#ifndef EFI_BOOTLOADER
+  setupNe24G4Overrides();
+#endif // EFI_BOOTLOADER
 }
 
 int boardGetAnalogInputDiagnostic(adc_channel_e hwChannel, float voltage) {
