@@ -57,6 +57,7 @@ protected:
 		m_tooth++;
 	}
 
+	// The four G teeth are alike, so the phase repeats every 6 Ne teeth
 	int phaseError() const {
 		int count = getTriggerCentral()->triggerState.getSynchronizationCounter();
 		return (((count - (m_tooth - 1)) % 6) + 6) % 6;
