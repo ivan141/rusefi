@@ -4,8 +4,8 @@
  * Couples Ne24G4Sync to rusEFI through the board overrides
  * (firmware/hw_layer/board_overrides.h, rusEFI master of 2026-12-24).
  *
- * Use: call setupNe24G4Overrides() at the end of setup_custom_board_overrides() in the
- * uaEFI board_configuration.cpp, and add this file to the board sources.
+ * Use: the uaEFI board_configuration.cpp includes this file and calls
+ * setupNe24G4Overrides() at the end of setup_custom_board_overrides().
  *
  * TunerStudio: trigger 12crank/24cam on Ne, cam input on G1, trigger angle offset +10,
  * Single Coil, Simultaneous injection, faster engine spin-up on.
