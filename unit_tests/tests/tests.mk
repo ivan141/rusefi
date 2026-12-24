@@ -295,3 +295,4 @@ TESTS_SRC_CPP = \
 	tests/bean/test_bean_logic.cpp
 
 TESTS_SRC_CPP += $(UNIT_TESTS_DIR)/tests/trigger/test_m749_board_hooks.cpp
+TESTS_SRC_CPP += $(UNIT_TESTS_DIR)/tests/trigger/test_ne24_g4.cpp
